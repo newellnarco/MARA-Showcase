@@ -41,10 +41,41 @@ flowchart LR
 
 All screenshots use invented patients.
 
-| | |
-|---|---|
-| ![Clinician view](docs/screenshots/clinician.png) | ![Authority strip](docs/screenshots/authority.png) |
-| ![Nurse handoff](docs/screenshots/handoff.png) | ![Audit log](docs/screenshots/audit.png) |
+**Clinician view**
+
+![Clinician view](docs/screenshots/clinician.png)
+
+**Authority strip**
+
+![Authority strip](docs/screenshots/authority.png)
+
+**Nurse handoff**
+
+![Nurse handoff](docs/screenshots/handoff.png)
+
+**Audit log**
+
+![Audit log](docs/screenshots/audit.png)
+
+**Guided tour**
+
+![Guided tour](docs/screenshots/guided-tour.png)
+
+**Triage questions**
+
+![Triage questions](docs/screenshots/triage-questions.png)
+
+**Triage wizard**
+
+![Triage wizard](docs/screenshots/triage-wizard.png)
+
+**Coverage check**
+
+![Coverage check](docs/screenshots/coverage.png)
+
+**Learning loop**
+
+![Learning loop](docs/screenshots/learning-loop.png)
 
 ## Read more
 
